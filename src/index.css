@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  /* SkyUI is dark and transparent over the game, so a dark gray/black background is better than parchment */
+  background: #000000;
+  color: #cccccc;
+  font-family: 'Roboto Condensed', 'Arial Narrow', sans-serif;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+/* Custom Skyrim Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #555555;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #888888;
+}
+
+/* SkyUI Utility Classes */
+.skyui-text {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.skyui-active {
+  color: #ffffff;
+}
+
+.skyui-border {
+  border-color: rgba(255, 255, 255, 0.2);
+}
